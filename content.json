@@ -2,7 +2,7 @@
   "site": {
     "name": "Alice Prigl d'Ondel",
     "affiliation": [
-      "Public health science",
+      "Public Health Science",
       "University of Gothenburg"
     ],
     "email": "gusprigal@student.gu.se",
@@ -16,8 +16,7 @@
       "heading": "About",
       "type": "text",
       "paragraphs": [
-        "I am a first-year student in the Master of Medical Science in Public Health Science at the University of Gothenburg. My background is in international studies, with experience in market intelligence and client-facing roles.",
-        "I am now building quantitative skills in epidemiology and biostatistics, with the aim of specialising in health economics and health technology assessment.",
+        "I am a first-year student in the Master of Medical Science in Public Health Science at the University of Gothenburg, aiming to specialise in health economics and health technology assessment. I bring an interdisciplinary background in international studies and experience in market intelligence and client-facing roles, and my path spans France, South Korea and Sweden.",
         "Available for internships and projects in 2027."
       ]
     },
@@ -27,10 +26,12 @@
       "heading": "My story",
       "type": "text",
       "paragraphs": [
-        "I began in luxury and fashion in Paris, in client service for Chanel and in sales at Zadig & Voltaire and Moschino. I enjoyed working towards targets and being measured on results.",
-        "In October 2020, I applied for a five-year full scholarship to study in Seoul. I was one of five people selected worldwide that year, and moved to Korea in February 2021, starting from the beginning, including the language.",
-        "At Hankuk University of Foreign Studies, I studied international relations, development economics, technology policy and global health. After graduating, I joined Thales Korea to understand how complex, regulated, government-driven markets work in practice.",
-        "I chose public health science in Gothenburg to learn disciplines that were new to me: epidemiology and biostatistics. I intend to follow the health economics track and take a quantitative approach to health technology assessment and health innovation."
+        "I began my career in luxury and fashion in Paris, in client service for Chanel and in sales at Zadig & Voltaire and Moschino. I enjoyed working towards measurable targets and being judged on results.",
+        "In October 2020, in the middle of the pandemic, I wanted a change. I had spent my whole life in and around Paris and the luxury industry, and I wanted to go to university. I applied for a five-year full scholarship to study in Seoul and was one of five people selected worldwide that year. In February 2021, I moved to Korea and started again from the beginning, including the language.",
+        "At Hankuk University of Foreign Studies, I majored in international studies, an interdisciplinary field spanning international relations, economics and political science. The Korean university system also allowed me to take additional courses beyond the major, which refined my interests in the politics of technology and development economics. Across these subjects, I was drawn to population-level questions: who is affected by a problem, how it is distributed, and what shapes it. Health became the subject that connected everything else I was studying. I came to see it as the foundation of much else, and that led me to public health.",
+        "Korea is also a global technology hub. I had always been interested in technology, and being immersed in that environment drew me towards health. To understand how complex technology markets work in practice, particularly in a highly regulated one like Korea's, I joined Thales Korea after graduating. My background pushed me to question what is often missing: the benefits of new technologies are not always evenly shared, and alongside their potential to improve health, they carry risks. Who benefits, who does not, and at what cost are questions I want to study.",
+        "I chose the public health science programme in Gothenburg for its strong mix of quantitative and qualitative approaches, and for its approach to health, including sustainable health, which matches how I see the field. My view of sustainable development is pragmatic: I want to improve health and the distribution of health technologies in ways that work in practice.",
+        "During my studies, I aim to specialise in health economics, and particularly in health technology assessment, bringing together my interdisciplinary background and rigorous quantitative and economic analysis to contribute to health innovation."
       ]
     },
     {
@@ -41,25 +42,21 @@
       "entries": [
         {
           "title": "Master of Medical Science, Public Health Science",
-          "subtitle": "University of Gothenburg, Sahlgrenska Academy",
-          "date": "2026 – 2028",
+          "subtitle": "University of Gothenburg, Sahlgrenska Academy, Sweden",
+          "date": "Aug 2026 – 2028 (expected)",
           "details": [
-            "Focus: epidemiology, biostatistics, health economics, HTA, HEOR."
+            "Aiming to specialise in health economics and health technology assessment during the programme."
           ]
         },
         {
           "title": "Bachelor of Arts, International Studies",
-          "subtitle": "Hankuk University of Foreign Studies, Seoul",
-          "date": "2021 – 2025",
+          "subtitle": "Hankuk University of Foreign Studies, Seoul, South Korea",
+          "date": "Sep 2021 – Jul 2025",
           "details": [
-            "GPA 4.17 · Dean's List · Full scholarship.",
-            "Focus: development economics, international relations, technology policy, global health."
+            "GPA 4.17 · Dean's List.",
+            "Full scholarship, one of five recipients selected worldwide that year.",
+            "Coursework: international relations, economics, political science, politics of technology, development economics."
           ]
-        },
-        {
-          "title": "Intensive Korean language programme",
-          "subtitle": "Hankuk University of Foreign Studies, Seoul",
-          "date": "2021"
         }
       ]
     },
@@ -74,40 +71,19 @@
           "subtitle": "Thales Korea, Seoul",
           "date": "Jan 2026 – Jul 2026",
           "details": [
-            "Developed market intelligence decks on the Korean technology and defence sectors, covering digital, cybersecurity, cloud, aerospace and maritime technologies.",
-            "Synthesised geopolitical and macroeconomic regional data for quarterly country reports (APAC/Korea) and general country reports."
+            "Developed market intelligence slide decks on Korea's technology and defence sectors (digital, cybersecurity, cloud, aerospace and maritime) for leadership and the sales team, to inform company decisions.",
+            "Synthesised geopolitical and macroeconomic data into analysis for quarterly country reports (APAC/Korea) and general country reports.",
+            "Worked with English- and Korean-language sources, including regulatory documents, Korean government datasets and open-source information."
           ]
         },
         {
-          "title": "Sales Associate",
-          "subtitle": "Moschino, Couture Flagship Store, Rue Saint-Honoré, Paris",
-          "date": "Sep 2019 – Sep 2020"
-        },
-        {
-          "title": "Sales Associate",
-          "subtitle": "Zadig & Voltaire, Printemps Haussmann Flagship Store, Paris",
-          "date": "Jul 2018 – Jul 2019",
+          "title": "Luxury and fashion: client service and sales",
+          "subtitle": "Paris, France",
+          "date": "Sep 2017 – Sep 2020",
           "details": [
-            "Ranked first in sales performance (revenue) for the year and top five in France on KPIs.",
-            "Generated 16% of total store revenue."
-          ]
-        },
-        {
-          "title": "Customer Service Assistant",
-          "subtitle": "MCM McCann, for Chanel France and Monaco",
-          "date": "Sep 2017 – Jun 2018",
-          "details": [
-            "Part-time, phone-based client service: 50–80 client interactions per day.",
-            "Handled inquiries, reservations and CRM data management."
-          ]
-        },
-        {
-          "title": "Marketing Assistant",
-          "subtitle": "Rigby Capital, Nanterre",
-          "date": "Jul 2017 – Sep 2017",
-          "details": [
-            "Seasonal position.",
-            "CRM data management: updated and synchronised prospect lists for the sales team."
+            "Sales Associate, Moschino (Couture Flagship Store), Sep 2019 – Sep 2020.",
+            "Sales Associate, Zadig & Voltaire (Printemps Haussmann Flagship Store), Jul 2018 – Jul 2019: ranked first in sales performance (revenue) for the year and top five in France on KPIs; generated 16% of total store revenue.",
+            "Customer Service Assistant, MCM McCann for Chanel France and Monaco, Sep 2017 – Jun 2018: part-time, phone-based client service with 50–80 interactions per day."
           ]
         }
       ]
@@ -121,36 +97,30 @@
         {
           "title": "Cohort Representative and Social Media Lead",
           "subtitle": "Education Council of Sahlgrenska Global Programs (EcoSGP), University of Gothenburg",
-          "date": "2026 – present",
+          "date": "Sep 2026 – present",
           "details": [
-            "Represents the first-year Public Health Science cohort.",
-            "Produces content for the council's social media channels."
+            "Represent the first-year Public Health Science cohort on the council.",
+            "Produce content for the council's social media channels."
           ]
         },
         {
           "title": "President",
           "subtitle": "International Research Club, Hankuk University of Foreign Studies",
-          "date": "2024 – 2025",
+          "date": "Sep 2024 – Jun 2025",
           "details": [
             "Grew membership from 7 to 15 members.",
-            "Managed the budget and relations with the administration.",
-            "Organised guest lectures and field trips; edited the semesterly student research journal."
-          ]
-        },
-        {
-          "title": "Guest Reporter",
-          "subtitle": "The Argus, Hankuk University of Foreign Studies",
-          "date": "2025",
-          "details": [
-            "Two published articles on linguistic rights and education diplomacy."
+            "Managed the budget and relations with the university administration.",
+            "Organised three guest lectures open to all university students, and field trips.",
+            "Edited the semesterly student research journal and chose the theme for each issue."
           ]
         },
         {
           "title": "Organisation Team Leader",
           "subtitle": "International Committee, Hankuk University of Foreign Studies",
-          "date": "2022 – 2025",
+          "date": "Mar 2022 – Jun 2025",
           "details": [
-            "Logistics, budgeting, funding and events for international students."
+            "Managed logistics, budgeting, funding and events for international students.",
+            "Regularly organised events for 20+ students, including a flea market attended by 150+ students."
           ]
         }
       ]
@@ -159,15 +129,64 @@
       "id": "projects",
       "title": "Projects",
       "heading": "Projects",
-      "type": "entries",
-      "entries": [
+      "type": "groups",
+      "groups": [
         {
-          "title": "The Determinant",
-          "subtitle": "Initiator and webmaster · in development",
-          "date": "2026",
-          "details": [
-            "A student publication on public health for Sahlgrenska Academy, to be proposed to EcoSGP.",
-            "I initiated the project and am designing and building its website. [Preview](https://the-determinant.aliceprigll.workers.dev/articles/quiet-revolution-public-health/)"
+          "heading": "",
+          "entries": [
+            {
+              "title": "The Determinant",
+              "subtitle": "Webmaster · In development",
+              "date": "2026",
+              "text": "A student publication on public health, \"Student Voices from Sahlgrenska Academy\", in development ahead of a proposal to the Education Council of Sahlgrenska Global Programs (EcoSGP). The idea came from within EcoSGP. I designed the magazine's format and structure and am building the website: its design, code and functionality. I am also setting up a content management system (Pages CMS), so that contributors can publish without touching the code."
+            }
+          ]
+        },
+        {
+          "heading": "Academic work · Spring 2025",
+          "note": "Coursework, not published.",
+          "entries": [
+            {
+              "title": "U.S. global health aid and access to SRHR services in Uganda",
+              "subtitle": "Gender and Development",
+              "details": [
+                "Academic study of how U.S. global health aid and bilateral conditionalities shape access to sexual and reproductive health and rights (SRHR) services in Uganda. Applied a feminist political economy framework to analyse donor–recipient power relations, funding dependency and policy instability, using SRHR policy documents, donor reports and peer-reviewed literature."
+              ]
+            },
+            {
+              "title": "Media representations of scientists and public trust",
+              "subtitle": "Politics of Technology",
+              "details": [
+                "Developed a coding model to evaluate how media representations of scientists influence public trust. Drew indicators from science and technology studies (Latour, Jasanoff, Pinch and Bijker, Haraway) and media framing theory, grouped them into discourse, visual and authority markers, and applied binary scoring (+1/0) to film samples. Presented the results in class."
+              ]
+            },
+            {
+              "title": "Bias in AI image generators",
+              "subtitle": "Politics of Technology",
+              "details": [
+                "Designed a small experiment testing whether AI image generators reproduce gender, racial and age biases. Reviewed the literature on algorithmic bias, ran fixed image prompts across repeated trials, and compared variation patterns (for example \"doctor\" versus \"nurse\") with existing studies."
+              ]
+            },
+            {
+              "title": "Critique of *Poor Economics* (Banerjee and Duflo)",
+              "subtitle": "Advanced Development Economics",
+              "details": [
+                "Research-based comparative critique of the book's randomised controlled trial (RCT) findings and arguments on health interventions and microfinance (Chapters 3 and 7), set against alternative empirical studies and methodologies. Delivered two seminar presentations and supplementary written critiques (Chapters 5 and 10)."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Writing",
+          "entries": [
+            {
+              "title": "Guest Reporter, The Argus",
+              "subtitle": "Hankuk University of Foreign Studies",
+              "date": "Spring 2025",
+              "details": [
+                "Two published articles on linguistic rights and education diplomacy."
+              ]
+            }
           ]
         }
       ]
@@ -180,15 +199,19 @@
       "entries": [
         {
           "title": "Data and analysis",
-          "subtitle": "Stata (in progress), Excel"
+          "subtitle": "Stata (in progress)"
         },
         {
           "title": "Tools",
-          "subtitle": "PowerPoint, Word, Google Workspace, generative AI tools, web development"
+          "subtitle": "Microsoft Office (Excel, PowerPoint, Word, Outlook), Google Workspace, generative AI tools, DaVinci Resolve, Final Cut Pro, web design and development (AI-assisted)"
         },
         {
           "title": "Communication",
           "subtitle": "Canva, Instagram, TikTok, LinkedIn, X, event promotion"
+        },
+        {
+          "title": "Soft skills",
+          "subtitle": "Objective-driven, evidence-driven, adaptable, curious, ambitious, self-starter"
         },
         {
           "title": "Languages",
@@ -200,9 +223,27 @@
       "id": "interests",
       "title": "Interests",
       "heading": "Interests",
-      "type": "text",
-      "paragraphs": [
-        "Health technology assessment, health economics of innovation, epidemiology and biostatistics, global health and development economics, technology policy."
+      "type": "groups",
+      "groups": [
+        {
+          "heading": "Professional",
+          "items": [
+            "Health technology assessment",
+            "Health economics of innovation",
+            "Development economics and global health",
+            "Politics of technology"
+          ]
+        },
+        {
+          "heading": "Personal",
+          "items": [
+            "Technology and video games",
+            "Digital design and video editing",
+            "Coding and building with AI tools",
+            "Horse riding",
+            "Travel and language learning"
+          ]
+        }
       ]
     },
     {
@@ -211,8 +252,7 @@
       "heading": "Contact",
       "type": "text",
       "paragraphs": [
-        "Email: [gusprigal@student.gu.se](mailto:gusprigal@student.gu.se)",
-        "LinkedIn: [linkedin.com/in/alice-prigl](https://www.linkedin.com/in/alice-prigl/)"
+        "Email: [gusprigal@student.gu.se](mailto:gusprigal@student.gu.se)"
       ]
     }
   ]

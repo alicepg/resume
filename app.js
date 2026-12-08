@@ -1,7 +1,7 @@
 {
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   // Text may contain [link text](https://...) or [email](mailto:...)
-  const fmt = s => esc(s).replace(/\[([^\]]+)\]\(((?:https?:|mailto:)[^)\s]+)\)/g, (m, t, u) =>
+  const fmt = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\[([^\]]+)\]\(((?:https?:|mailto:)[^)\s]+)\)/g, (m, t, u) =>
     `<a href="${u}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`);
 
   const ICONS = {
@@ -13,11 +13,17 @@
     const d = e.details && e.details.length;
     return `<article class="entry">
       <div class="head"><div><div class="etitle">${fmt(e.title)}</div>${e.subtitle ? `<div class="esub">${fmt(e.subtitle)}</div>` : ''}</div>${e.date ? `<span class="edate">${esc(e.date)}</span>` : ''}</div>
+      ${e.text ? `<p class="etext">${fmt(e.text)}</p>` : ''}
       ${d ? `<button class="more" type="button" aria-expanded="false">Details</button><ul class="details" hidden>${e.details.map(x => `<li>${fmt(x)}</li>`).join('')}</ul>` : ''}
     </article>`;
   };
 
+  const group = g => `<div class="grp">${g.heading ? `<h3>${esc(g.heading)}</h3>` : ''}${g.note ? `<p class="gnote">${fmt(g.note)}</p>` : ''}${
+    g.items ? `<ul class="items">${g.items.map(i => `<li>${fmt(i)}</li>`).join('')}</ul>` : (g.entries || []).map(entry).join('')
+  }</div>`;
+
   const render = p => `<section class="page"><h2>${esc(p.heading || p.title)}</h2>${
+    p.type === 'groups' ? (p.groups || []).map(group).join('') :
     p.type === 'entries' ? (p.entries || []).map(entry).join('') : (p.paragraphs || []).map(t => `<p>${fmt(t)}</p>`).join('')
   }</section>`;
 
