@@ -97,3 +97,5 @@ footer{border-top:1px solid var(--rule);margin:16px 0 0 56px;max-width:824px;pad
   h2{font-size:24px}
   .head{flex-direction:column;gap:2px}
 }
+
+strong{font-weight:600;color:var(--accent)}

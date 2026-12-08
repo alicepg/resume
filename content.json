@@ -43,7 +43,7 @@
         {
           "title": "Master of Medical Science, Public Health Science",
           "subtitle": "University of Gothenburg, Sahlgrenska Academy, Gothenburg, Sweden",
-          "date": "Aug 2026 – 2028",
+          "date": "Aug 2026 – Jun 2028",
           "details": [
             "Aiming to specialise in health economics and health technology assessment during the programme."
           ]
@@ -63,7 +63,7 @@
     {
       "id": "experience",
       "title": "Experience",
-      "heading": "Experience & Leadership",
+      "heading": "Experience & leadership",
       "type": "groups",
       "groups": [
         {
@@ -80,7 +80,7 @@
               ]
             },
             {
-              "title": "Luxury and fashion: client service and sales",
+              "title": "Client Service and Sales, Luxury and Fashion",
               "subtitle": "Paris, France",
               "date": "Sep 2017 – Sep 2020",
               "details": [
@@ -196,8 +196,8 @@
     },
     {
       "id": "skills",
-      "title": "Skills & Interests",
-      "heading": "Skills & Interests",
+      "title": "Skills & interests",
+      "heading": "Skills & interests",
       "type": "groups",
       "groups": [
         {
