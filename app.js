@@ -35,7 +35,7 @@
     document.getElementById('icons').innerHTML =
       (s.email ? `<a href="mailto:${esc(s.email)}" aria-label="Email">${ICONS.mail}</a>` : '') +
       (s.linkedin ? `<a href="${esc(s.linkedin)}" target="_blank" rel="noopener" aria-label="LinkedIn">${ICONS.linkedin}</a>` : '');
-    document.getElementById('foot').textContent = s.footer || '';
+    document.getElementById('foot').innerHTML = `<span>${esc(s.footer || '')}</span><span class="flinks">${s.email ? `<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>` : ''}${s.linkedin ? `<a href="${esc(s.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>` : ''}</span>`;
     const nav = document.getElementById('nav'), main = document.getElementById('main');
     nav.innerHTML = pages.map(p => `<a href="#${esc(p.id)}" data-id="${esc(p.id)}">${esc(p.title)}</a>`).join('');
 

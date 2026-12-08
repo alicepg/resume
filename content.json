@@ -63,64 +63,66 @@
     {
       "id": "experience",
       "title": "Experience",
-      "heading": "Experience",
-      "type": "entries",
-      "entries": [
+      "heading": "Experience & Leadership",
+      "type": "groups",
+      "groups": [
         {
-          "title": "Strategy and Export Sales Intern",
-          "subtitle": "Thales Korea, Seoul",
-          "date": "Jan 2026 – Jul 2026",
-          "details": [
-            "Developed market intelligence slide decks on Korea's technology and defence sectors (digital, cybersecurity, cloud, aerospace and maritime) for leadership and the sales team, to inform company decisions.",
-            "Synthesised geopolitical and macroeconomic data into analysis for quarterly country reports (APAC/Korea) and general country reports.",
-            "Worked with English- and Korean-language sources, including regulatory documents, Korean government datasets and open-source information."
+          "heading": "Experience",
+          "entries": [
+            {
+              "title": "Strategy and Export Sales Intern",
+              "subtitle": "Thales Korea, Seoul",
+              "date": "Jan 2026 – Jul 2026",
+              "details": [
+                "Developed market intelligence slide decks on Korea's technology and defence sectors (digital, cybersecurity, cloud, aerospace and maritime) for leadership and the sales team, to inform company decisions.",
+                "Synthesised geopolitical and macroeconomic data into analysis for quarterly country reports (APAC/Korea) and general country reports.",
+                "Worked with English- and Korean-language sources, including regulatory documents, Korean government datasets and open-source information."
+              ]
+            },
+            {
+              "title": "Luxury and fashion: client service and sales",
+              "subtitle": "Paris, France",
+              "date": "Sep 2017 – Sep 2020",
+              "details": [
+                "Sales Associate, Moschino (Couture Flagship Store), Sep 2019 – Sep 2020.",
+                "Sales Associate, Zadig & Voltaire (Printemps Haussmann Flagship Store), Jul 2018 – Jul 2019: ranked first in sales performance (revenue) for the year and top five in France on KPIs; generated 16% of total store revenue.",
+                "Customer Service Assistant, MCM McCann for Chanel France and Monaco, Sep 2017 – Jun 2018: part-time, phone-based client service with 50–80 interactions per day."
+              ]
+            }
           ]
         },
         {
-          "title": "Luxury and fashion: client service and sales",
-          "subtitle": "Paris, France",
-          "date": "Sep 2017 – Sep 2020",
-          "details": [
-            "Sales Associate, Moschino (Couture Flagship Store), Sep 2019 – Sep 2020.",
-            "Sales Associate, Zadig & Voltaire (Printemps Haussmann Flagship Store), Jul 2018 – Jul 2019: ranked first in sales performance (revenue) for the year and top five in France on KPIs; generated 16% of total store revenue.",
-            "Customer Service Assistant, MCM McCann for Chanel France and Monaco, Sep 2017 – Jun 2018: part-time, phone-based client service with 50–80 interactions per day."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "leadership",
-      "title": "Leadership",
-      "heading": "Leadership",
-      "type": "entries",
-      "entries": [
-        {
-          "title": "Cohort Representative and Social Media Lead",
-          "subtitle": "Education Council of Sahlgrenska Global Programs (EcoSGP), University of Gothenburg",
-          "date": "Sep 2026 – present",
-          "details": [
-            "Represent the first-year Public Health Science cohort on the council.",
-            "Produce content for the council's social media channels."
-          ]
-        },
-        {
-          "title": "President",
-          "subtitle": "International Research Club, Hankuk University of Foreign Studies",
-          "date": "Sep 2024 – Jun 2025",
-          "details": [
-            "Grew membership from 7 to 15 members.",
-            "Managed the budget and relations with the university administration.",
-            "Organised three guest lectures open to all university students, and field trips.",
-            "Edited the semesterly student research journal and chose the theme for each issue."
-          ]
-        },
-        {
-          "title": "Organisation Team Leader",
-          "subtitle": "International Committee, Hankuk University of Foreign Studies",
-          "date": "Mar 2022 – Jun 2025",
-          "details": [
-            "Managed logistics, budgeting, funding and events for international students.",
-            "Regularly organised events for 20+ students, including a flea market attended by 150+ students."
+          "heading": "Leadership",
+          "entries": [
+            {
+              "title": "Cohort Representative and Social Media Lead",
+              "subtitle": "Education Council of Sahlgrenska Global Programs (EcoSGP), University of Gothenburg",
+              "date": "Sep 2026 – present",
+              "details": [
+                "Represent the first-year Public Health Science cohort on the council.",
+                "Produce content for the council's social media channels."
+              ]
+            },
+            {
+              "title": "President",
+              "subtitle": "International Research Club, Hankuk University of Foreign Studies",
+              "date": "Sep 2024 – Jun 2025",
+              "details": [
+                "Grew membership from 7 to 15 members.",
+                "Managed the budget and relations with the university administration.",
+                "Organised three guest lectures open to all university students, and field trips.",
+                "Edited the semesterly student research journal and chose the theme for each issue."
+              ]
+            },
+            {
+              "title": "Organisation Team Leader",
+              "subtitle": "International Committee, Hankuk University of Foreign Studies",
+              "date": "Mar 2022 – Jun 2025",
+              "details": [
+                "Managed logistics, budgeting, funding and events for international students.",
+                "Regularly organised events for 20+ students, including a flea market attended by 150+ students."
+              ]
+            }
           ]
         }
       ]
@@ -138,7 +140,7 @@
               "title": "The Determinant",
               "subtitle": "Webmaster · In development",
               "date": "2026",
-              "text": "A student publication on public health, \"Student Voices from Sahlgrenska Academy\", in development ahead of a proposal to the Education Council of Sahlgrenska Global Programs (EcoSGP). The idea came from within EcoSGP. I designed the magazine's format and structure and am building the website: its design, code and functionality. I am also setting up a content management system (Pages CMS), so that contributors can publish without touching the code."
+              "text": "A student publication on public health, \"Student Voices from Sahlgrenska Academy\", in development ahead of a proposal to the Education Council of Sahlgrenska Global Programs (EcoSGP). The idea came from within EcoSGP. I designed the magazine's format and structure and am building the website: its design, code and functionality. I am also setting up a content management system (Pages CMS), so that contributors can publish without touching the code. [Visit the magazine](https://the-determinant.aliceprigll.workers.dev)."
             }
           ]
         },
@@ -194,40 +196,37 @@
     },
     {
       "id": "skills",
-      "title": "Skills",
-      "heading": "Skills",
-      "type": "entries",
-      "entries": [
-        {
-          "title": "Data and analysis",
-          "subtitle": "Stata (in progress)"
-        },
-        {
-          "title": "Tools",
-          "subtitle": "Microsoft Office (Excel, PowerPoint, Word, Outlook), Google Workspace, generative AI tools, DaVinci Resolve, Final Cut Pro, web design and development (AI-assisted)"
-        },
-        {
-          "title": "Communication",
-          "subtitle": "Canva, Instagram, TikTok, LinkedIn, X, event promotion"
-        },
-        {
-          "title": "Soft skills",
-          "subtitle": "Objective-driven, evidence-driven, adaptable, curious, ambitious, self-starter"
-        },
-        {
-          "title": "Languages",
-          "subtitle": "French (native), English (fluent), Korean (conversational)"
-        }
-      ]
-    },
-    {
-      "id": "interests",
-      "title": "Interests",
-      "heading": "Interests",
+      "title": "Skills & Interests",
+      "heading": "Skills & Interests",
       "type": "groups",
       "groups": [
         {
-          "heading": "Professional",
+          "heading": "Skills",
+          "entries": [
+            {
+              "title": "Data and analysis",
+              "subtitle": "Stata (in progress)"
+            },
+            {
+              "title": "Tools",
+              "subtitle": "Microsoft Office (Excel, PowerPoint, Word, Outlook), Google Workspace, generative AI tools, DaVinci Resolve, Final Cut Pro, web design and development (AI-assisted)"
+            },
+            {
+              "title": "Communication",
+              "subtitle": "Canva, Instagram, TikTok, LinkedIn, X, event promotion"
+            },
+            {
+              "title": "Soft skills",
+              "subtitle": "Objective-driven, evidence-driven, adaptable, curious, ambitious, self-starter"
+            },
+            {
+              "title": "Languages",
+              "subtitle": "French (native), English (fluent), Korean (conversational)"
+            }
+          ]
+        },
+        {
+          "heading": "Professional interests",
           "items": [
             "Health technology assessment",
             "Health economics of innovation",
@@ -236,7 +235,7 @@
           ]
         },
         {
-          "heading": "Personal",
+          "heading": "Personal interests",
           "items": [
             "Technology and video games",
             "Digital design and video editing",
@@ -245,15 +244,6 @@
             "Travel and language learning"
           ]
         }
-      ]
-    },
-    {
-      "id": "contact",
-      "title": "Contact",
-      "heading": "Contact",
-      "type": "text",
-      "paragraphs": [
-        "Email: [gusprigal@student.gu.se](mailto:gusprigal@student.gu.se)"
       ]
     }
   ]

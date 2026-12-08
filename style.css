@@ -37,7 +37,7 @@ a:hover{text-decoration:underline}
 .nav a[aria-current=page]{background:var(--wash);color:var(--accent);font-weight:700}
 
 /* Content */
-main{flex:1;min-width:0;padding:56px 0 64px 56px;max-width:880px}
+main{flex:1;min-width:0;padding:56px 0 20px 56px;max-width:880px}
 main:focus{outline:none}
 .page{animation:in .3s ease}
 @keyframes in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
@@ -69,7 +69,10 @@ em{font-style:italic}
 .items{list-style:none;color:var(--soft)}
 .items li{padding:9px 0;border-bottom:1px solid var(--rule)}
 .items li:last-child{border-bottom:0}
-footer{border-top:1px solid var(--rule);margin:40px 0 0 56px;max-width:824px;padding:20px 0;color:var(--mute);font-size:14px}
+footer{border-top:1px solid var(--rule);margin:16px 0 0 56px;max-width:824px;padding:20px 0;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px}
+.flinks{display:flex;gap:24px}
+.flinks a{color:var(--soft)}
+.flinks a:hover{color:var(--accent)}
 
 /* Tablet and phone: sidebar becomes a header, menu wraps */
 @media(max-width:860px){
@@ -84,7 +87,7 @@ footer{border-top:1px solid var(--rule);margin:40px 0 0 56px;max-width:824px;pad
   .nav{flex-direction:row;flex-wrap:wrap;margin-top:18px;padding-top:12px;gap:2px}
   .nav a{padding:8px 12px;font-size:15px}
   main{padding:28px 0 40px;max-width:none}
-  footer{margin:0;max-width:none}
+  footer{margin:0;max-width:none;padding:18px 0 24px}
   h2{font-size:24px}
   .head{flex-direction:column;gap:2px}
 }
