@@ -23,7 +23,7 @@ a:hover{text-decoration:underline}
 
 /* Sidebar */
 .side{width:var(--side);flex:none;position:sticky;top:0;height:100vh;overflow-y:auto;padding:44px 24px 32px 0;display:flex;flex-direction:column;align-items:center;text-align:center}
-.photo{display:block;width:200px;aspect-ratio:1/1;object-fit:cover;background:var(--wash)}
+.photo{display:block;width:200px;aspect-ratio:4/5;object-fit:cover;background:var(--wash)}
 .name{font:700 22px/1.25 var(--head);margin-top:20px;letter-spacing:.01em}
 .aff{font-size:15px;color:var(--soft);line-height:1.7;margin-top:6px}
 .who{width:100%}
@@ -43,7 +43,7 @@ main:focus{outline:none}
 @keyframes in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.page{animation:none}}
 h2{font:700 28px/1.2 var(--head);padding-bottom:12px;margin-bottom:26px;border-bottom:1px solid var(--rule)}
-.page>p{color:var(--soft);margin-bottom:16px;max-width:68ch}
+.page>p{color:var(--soft);margin-bottom:16px;max-width:none;text-align:justify}
 
 .entry{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid var(--rule)}
 .entry:last-child{border-bottom:0;margin-bottom:0}
@@ -65,7 +65,7 @@ em{font-style:italic}
 .grp h3{font:700 20px/1.3 var(--head);margin-bottom:6px}
 .gnote{color:var(--mute);font-size:15px;margin-bottom:16px}
 .grp>.entry:first-of-type{margin-top:14px}
-.etext{color:var(--soft);margin-top:10px;max-width:68ch}
+.etext{color:var(--soft);margin-top:10px;max-width:none;text-align:justify}
 .items{list-style:none;color:var(--soft)}
 .items li{padding:9px 0;border-bottom:1px solid var(--rule)}
 .items li:last-child{border-bottom:0}
