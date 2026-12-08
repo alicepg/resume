@@ -27,7 +27,7 @@
     p.type === 'entries' ? (p.entries || []).map(entry).join('') : (p.paragraphs || []).map(t => `<p>${fmt(t)}</p>`).join('')
   }</section>`;
 
-  fetch('content.json').then(r => r.json()).then(c => {
+  fetch('content.json', {cache: 'no-cache'}).then(r => r.json()).then(c => {
     const s = c.site, pages = c.pages;
     document.title = s.name;
     document.getElementById('name').textContent = s.name;
