@@ -64,8 +64,8 @@ h2::after{content:'';position:absolute;left:0;bottom:-1px;width:56px;height:3px;
 .details[hidden]{display:none}
 
 em{font-style:italic}
-.grp{margin-bottom:34px}
-.grp h3{font:700 20px/1.3 var(--head);margin-bottom:6px}
+.grp{margin-bottom:48px}
+.grp h3{font:700 14px/1.3 var(--head);text-transform:uppercase;letter-spacing:.14em;color:var(--accent);padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--accent)}
 .gnote{color:var(--mute);font-size:15px;margin-bottom:16px}
 .grp>.entry:first-of-type{margin-top:14px}
 .etext{color:var(--soft);margin-top:10px;max-width:none;text-align:justify}

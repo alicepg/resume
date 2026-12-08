@@ -42,8 +42,8 @@
       "entries": [
         {
           "title": "Master of Medical Science, Public Health Science",
-          "subtitle": "University of Gothenburg, Sahlgrenska Academy, Sweden",
-          "date": "Aug 2026 – 2028 (expected)",
+          "subtitle": "University of Gothenburg, Sahlgrenska Academy, Gothenburg, Sweden",
+          "date": "Aug 2026 – 2028",
           "details": [
             "Aiming to specialise in health economics and health technology assessment during the programme."
           ]
@@ -209,7 +209,7 @@
             },
             {
               "title": "Tools",
-              "subtitle": "Microsoft Office (Excel, PowerPoint, Word, Outlook), Google Workspace, generative AI tools, DaVinci Resolve, Final Cut Pro, web design and development (AI-assisted)"
+              "subtitle": "Microsoft Office (Excel, PowerPoint, Word), LLMs, DaVinci Resolve, Final Cut Pro, web design and development (AI-assisted)"
             },
             {
               "title": "Communication",
