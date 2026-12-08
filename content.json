@@ -1,0 +1,219 @@
+{
+  "site": {
+    "name": "Alice Prigl d'Ondel",
+    "affiliation": [
+      "Public health science",
+      "University of Gothenburg"
+    ],
+    "email": "gusprigal@student.gu.se",
+    "linkedin": "https://www.linkedin.com/in/alice-prigl/",
+    "footer": "© 2026 Alice Prigl d'Ondel"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "heading": "About",
+      "type": "text",
+      "paragraphs": [
+        "I am a first-year student in the Master of Medical Science in Public Health Science at the University of Gothenburg. My background is in international studies, with experience in market intelligence and client-facing roles.",
+        "I am now building quantitative skills in epidemiology and biostatistics, with the aim of specialising in health economics and health technology assessment.",
+        "Available for internships and projects in 2027."
+      ]
+    },
+    {
+      "id": "story",
+      "title": "My story",
+      "heading": "My story",
+      "type": "text",
+      "paragraphs": [
+        "I began in luxury and fashion in Paris, in client service for Chanel and in sales at Zadig & Voltaire and Moschino. I enjoyed working towards targets and being measured on results.",
+        "In October 2020, I applied for a five-year full scholarship to study in Seoul. I was one of five people selected worldwide that year, and moved to Korea in February 2021, starting from the beginning, including the language.",
+        "At Hankuk University of Foreign Studies, I studied international relations, development economics, technology policy and global health. After graduating, I joined Thales Korea to understand how complex, regulated, government-driven markets work in practice.",
+        "I chose public health science in Gothenburg to learn disciplines that were new to me: epidemiology and biostatistics. I intend to follow the health economics track and take a quantitative approach to health technology assessment and health innovation."
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "heading": "Education",
+      "type": "entries",
+      "entries": [
+        {
+          "title": "Master of Medical Science, Public Health Science",
+          "subtitle": "University of Gothenburg, Sahlgrenska Academy",
+          "date": "2026 – 2028",
+          "details": [
+            "Focus: epidemiology, biostatistics, health economics, HTA, HEOR."
+          ]
+        },
+        {
+          "title": "Bachelor of Arts, International Studies",
+          "subtitle": "Hankuk University of Foreign Studies, Seoul",
+          "date": "2021 – 2025",
+          "details": [
+            "GPA 4.17 · Dean's List · Full scholarship.",
+            "Focus: development economics, international relations, technology policy, global health."
+          ]
+        },
+        {
+          "title": "Intensive Korean language programme",
+          "subtitle": "Hankuk University of Foreign Studies, Seoul",
+          "date": "2021"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "title": "Experience",
+      "heading": "Experience",
+      "type": "entries",
+      "entries": [
+        {
+          "title": "Strategy and Export Sales Intern",
+          "subtitle": "Thales Korea, Seoul",
+          "date": "Jan 2026 – Jul 2026",
+          "details": [
+            "Developed market intelligence decks on the Korean technology and defence sectors, covering digital, cybersecurity, cloud, aerospace and maritime technologies.",
+            "Synthesised geopolitical and macroeconomic regional data for quarterly country reports (APAC/Korea) and general country reports."
+          ]
+        },
+        {
+          "title": "Sales Associate",
+          "subtitle": "Moschino, Couture Flagship Store, Rue Saint-Honoré, Paris",
+          "date": "Sep 2019 – Sep 2020"
+        },
+        {
+          "title": "Sales Associate",
+          "subtitle": "Zadig & Voltaire, Printemps Haussmann Flagship Store, Paris",
+          "date": "Jul 2018 – Jul 2019",
+          "details": [
+            "Ranked first in sales performance (revenue) for the year and top five in France on KPIs.",
+            "Generated 16% of total store revenue."
+          ]
+        },
+        {
+          "title": "Customer Service Assistant",
+          "subtitle": "MCM McCann, for Chanel France and Monaco",
+          "date": "Sep 2017 – Jun 2018",
+          "details": [
+            "Part-time, phone-based client service: 50–80 client interactions per day.",
+            "Handled inquiries, reservations and CRM data management."
+          ]
+        },
+        {
+          "title": "Marketing Assistant",
+          "subtitle": "Rigby Capital, Nanterre",
+          "date": "Jul 2017 – Sep 2017",
+          "details": [
+            "Seasonal position.",
+            "CRM data management: updated and synchronised prospect lists for the sales team."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "title": "Leadership",
+      "heading": "Leadership",
+      "type": "entries",
+      "entries": [
+        {
+          "title": "Cohort Representative and Social Media Lead",
+          "subtitle": "Education Council of Sahlgrenska Global Programs (EcoSGP), University of Gothenburg",
+          "date": "2026 – present",
+          "details": [
+            "Represents the first-year Public Health Science cohort.",
+            "Produces content for the council's social media channels."
+          ]
+        },
+        {
+          "title": "President",
+          "subtitle": "International Research Club, Hankuk University of Foreign Studies",
+          "date": "2024 – 2025",
+          "details": [
+            "Grew membership from 7 to 15 members.",
+            "Managed the budget and relations with the administration.",
+            "Organised guest lectures and field trips; edited the semesterly student research journal."
+          ]
+        },
+        {
+          "title": "Guest Reporter",
+          "subtitle": "The Argus, Hankuk University of Foreign Studies",
+          "date": "2025",
+          "details": [
+            "Two published articles on linguistic rights and education diplomacy."
+          ]
+        },
+        {
+          "title": "Organisation Team Leader",
+          "subtitle": "International Committee, Hankuk University of Foreign Studies",
+          "date": "2022 – 2025",
+          "details": [
+            "Logistics, budgeting, funding and events for international students."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "heading": "Projects",
+      "type": "entries",
+      "entries": [
+        {
+          "title": "The Determinant",
+          "subtitle": "Initiator and webmaster · in development",
+          "date": "2026",
+          "details": [
+            "A student publication on public health for Sahlgrenska Academy, to be proposed to EcoSGP.",
+            "I initiated the project and am designing and building its website. [Preview](https://the-determinant.aliceprigll.workers.dev/articles/quiet-revolution-public-health/)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "heading": "Skills",
+      "type": "entries",
+      "entries": [
+        {
+          "title": "Data and analysis",
+          "subtitle": "Stata (in progress), Excel"
+        },
+        {
+          "title": "Tools",
+          "subtitle": "PowerPoint, Word, Google Workspace, generative AI tools, web development"
+        },
+        {
+          "title": "Communication",
+          "subtitle": "Canva, Instagram, TikTok, LinkedIn, X, event promotion"
+        },
+        {
+          "title": "Languages",
+          "subtitle": "French (native), English (fluent), Korean (conversational)"
+        }
+      ]
+    },
+    {
+      "id": "interests",
+      "title": "Interests",
+      "heading": "Interests",
+      "type": "text",
+      "paragraphs": [
+        "Health technology assessment, health economics of innovation, epidemiology and biostatistics, global health and development economics, technology policy."
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "heading": "Contact",
+      "type": "text",
+      "paragraphs": [
+        "Email: [gusprigal@student.gu.se](mailto:gusprigal@student.gu.se)",
+        "LinkedIn: [linkedin.com/in/alice-prigl](https://www.linkedin.com/in/alice-prigl/)"
+      ]
+    }
+  ]
+}
